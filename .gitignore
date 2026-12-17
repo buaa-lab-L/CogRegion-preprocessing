@@ -1,0 +1,11 @@
+# Allow only package source and documentation. Exclude runtime data by default.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/*.py
+!/requirements*.txt
+!/assets/
+!/assets/asset_manifest.json
+!/tests/
+!/tests/test_pipeline.py

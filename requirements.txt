@@ -1,0 +1,7 @@
+# Tested with CPython 3.12, macOS arm64. Platform-independent source package.
+antspyx==0.6.3
+nibabel==5.4.2
+numpy==2.3.5
+scipy==1.15.3
+pydicom==3.0.2
+dicom2nifti==2.6.2

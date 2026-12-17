@@ -1,0 +1,34 @@
+{
+  "files": [
+    {
+      "path": "assets/MNI152_T1_1mm_Brain.nii.gz",
+      "source_url": "https://git.fmrib.ox.ac.uk/fsl/data_standard/-/raw/master/MNI152_T1_1mm_brain.nii.gz?inline=false",
+      "bytes": 4807363,
+      "sha256": "6424d28573d6c025468f3c85b4397e79c665b411d230d845e4d5f51c0f58cb50"
+    },
+    {
+      "path": "assets/AAL/ROI_MNI_V4.nii",
+      "source_url": "https://raw.githubusercontent.com/fieldtrip/fieldtrip/master/template/atlas/aal/ROI_MNI_V4.nii",
+      "bytes": 1805610,
+      "sha256": "91e8ec62a293c2a28c8e7343f37abb978ab941c5e26fbc496945c66d073a2cd8"
+    },
+    {
+      "path": "assets/AAL/ROI_MNI_V4.txt",
+      "source_url": "https://raw.githubusercontent.com/fieldtrip/fieldtrip/master/template/atlas/aal/ROI_MNI_V4.txt",
+      "bytes": 2872,
+      "sha256": "3be17d5308d085f34ee6f0b747988bf2ffe3077aa9cc6f58a0f1ecd430051a5b"
+    },
+    {
+      "path": "assets/ANTsXNet/brainExtractionRobustT1.h5",
+      "source_url": "https://ndownloader.figshare.com/files/34821874",
+      "bytes": 5683832,
+      "sha256": "bc567a7706a88925ea01e4d73efa07ca0168acc2c01d80a3ae33d9e7984b8706"
+    },
+    {
+      "path": "assets/ANTsXNet/S_template3.nii.gz",
+      "source_url": "https://ndownloader.figshare.com/files/22597175",
+      "bytes": 14969865,
+      "sha256": "bfaec60f931141f983f39c450d7b3059286809148ba3c5a744add755756958cd"
+    }
+  ]
+}
